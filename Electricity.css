@@ -1,0 +1,43 @@
+h1{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+     background:linear-gradient(rgb(192, 255, 205),yellow) ;
+}
+.Elec{
+    text-align: center;
+}
+table{
+    text-align: center;
+      padding-left: 700px;
+      padding-right: 800px;
+      
+}
+td{
+    padding:50px;
+    background-color: rgb(237, 238, 126);
+}
+th{
+    padding:30px;
+    background-color: rgb(210, 247, 101);
+}
+button{
+    background-color: aqua;
+    cursor:pointer;
+    padding: 50px;
+    align-items: center;
+}
+button:hover{
+    background-color: aquamarine;
+}
+input{
+    background-color:pink;
+    padding:40px;
+}
+h3{
+    padding-right: 1700px;
+}

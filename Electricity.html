@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="Stylesheet" type="text/css" href="./Electricity.css">
+</head>
+<body>
+    <h1> Welcome To My Electricity Bill Calc</h1>
+    <h2>Current Tariff Slabs</h2>
+        <table>
+        <tr>
+            <th>Units</th>
+            <th>Rates per unit</th>
+        </tr>
+        <tr>
+            <td>
+                0-100
+            </td>
+            <td>
+                5
+            </td>
+
+        </tr>
+        <tr>
+            <td>
+                101-200
+            </td>
+            <td>
+                7
+            </td>
+        </tr>
+        <tr>
+            <td>
+            201 and above
+            </td>
+            <td>
+                10
+            </td>
+        </tr>
+        </table>
+        <h2><b>Enter units consumed</b></h2>
+        <input type="text" id="num1" placeholder="Units consumed"></input>
+        <h2>
+            
+        </h2>
+        <div class="but">
+        <button onclick="calculate()">Get you're bill here!</button>
+         <h2 id="result"></h2>
+        </div>
+    <h1>Page by 2500030484 CH.V.S.NAGASRI</h1>
+    <script src="./Electricity.js"></script>
+</body>
+</html>
